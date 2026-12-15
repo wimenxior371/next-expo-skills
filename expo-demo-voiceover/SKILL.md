@@ -1,5 +1,5 @@
 ---
-name: expo-narrated-demo-video
+name: expo-demo-voiceover
 description: Produce a scripted, narrated demo video of a mobile (Expo / React Native) app - drive each scenario on the iOS simulator, record it, write the narration as a timed SRT file, then add an ElevenLabs voiceover with ffmpeg. Use for sprint demos, stakeholder walkthroughs, release notes videos, or any app screen recording that needs a voiceover or subtitles.
 ---
 
