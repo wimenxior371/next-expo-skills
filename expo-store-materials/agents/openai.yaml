@@ -1,0 +1,4 @@
+interface:
+  display_name: "Expo Store Materials"
+  short_description: "Capture and prepare localized Apple and Play store assets"
+  default_prompt: "Use $expo-store-materials to prepare localized App Store and Google Play listings and screenshots for this app."
